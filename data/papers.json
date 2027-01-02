@@ -1,21 +1,454 @@
 {
-  "generated_at": "2026-12-26T04:41:24.369459Z",
-  "next_update": "2027-01-02T00:00:00Z",
+  "generated_at": "2027-01-02T05:01:14.984736Z",
+  "next_update": "2027-01-09T00:00:00Z",
   "papers": {
     "ns": {
       "new": [
         {
-          "pmid": "43018508",
-          "title": "Left Atrial Appendage Closure in Atrial Fibrillation Patients With High Risk of Stroke and Bleeding: An Individual Participant Data Meta-Analysis of Randomized Trials.",
-          "abstract": "[BACKGROUND] Percutaneous left atrial appendage closure (LAAC) is increasingly used as an alternative to oral anticoagulation for stroke prevention in atrial fibrillation. Its comparative effectiveness and safety in patients at a high risk of both stroke and bleeding remain uncertain. [OBJECTIVES] We evaluated the efficacy and safety of LAAC vs contemporary medical therapy in a high-risk population using individual participant data from randomized trials. [METHODS] Bibliographic databases and trial registries through August 5, 2026, were searched for randomized trials comparing percutaneous LAAC with contemporary medical therapy in populations with a trial-level mean CHA [RESULTS] CLOSURE-AF (Left Atrial Appendage CLOSURE in Patients With Atrial Fibrillation Compared to Medical Therapy) an…",
-          "authors": "Skurk C, Eitel I, Thevathasan T, Neuzil P, Kirchhof P, et al.",
-          "journal": "J Am Coll Cardiol",
+          "pmid": "41923549",
+          "title": "General Anesthesia Versus Conscious Sedation for Endovascular Thrombectomy in Patients With Acute Ischemic Stroke: Updated Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+          "abstract": "The optimal anesthetic technique during endovascular thrombectomy (EVT) for acute ischemic stroke (AIS) remains uncertain. General anesthesia (GA) provides airway protection and procedural stability, whereas conscious sedation (CS) offers faster workflow and the ability to monitor neurological status. This updated systematic review and meta-analysis (SRMA) aims to summarize and update the existing literature from randomized controlled trials (RCTs) to guide the selection of the most appropriate anesthetic technique during EVT for AIS. We searched the electronic databases of PubMed, ProQuest, and Scopus from their inception to October 17, 2025. No time or language restrictions were applied. Only RCTs were included. The SRMA protocol was registered with PROSPERO (ID: CRD420251170612) on 18th…",
+          "authors": "Francis T, Kumar Mishra R, Sriganesh K, Chakrabarti D, Nagamangala PN",
+          "journal": "J Neurosurg Anesthesiol",
           "year": 2026,
-          "doi": "10.1016/j.jacc.2026.09.033",
+          "doi": "10.1097/ANA.0000000000001110",
           "evLevel": "1a",
           "subcat": "stroke",
           "field": "ns",
-          "id": "ns_43018508",
+          "id": "ns_41923549",
+          "citations": 2,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42710601",
+          "title": "Pre-emptive embolization of aneurysm sac side branches in endovascular aneurysm repair: A systematic review and meta-analysis.",
+          "abstract": "[BACKGROUND] Pre-emptive side branch embolization (PBE), typically targeting the inferior mesenteric artery (IMA) or lumbar artery during endovascular aneurysm repair, usually aims to prevent type II endoleaks (T2ELs), but its true role remains unclear. This study evaluates the impact of PBE on sac dynamics, aneurysm-related reinterventions, T2EL incidence, rupture, and mortality. [METHODS] We conducted a systematic review and meta-analysis of studies assessing the effect of PBE during endovascular aneurysm repair. PubMed, EMBASE, and Cochrane were searched up to February 2026. Outcomes included T2EL and type I endoleak incidence, aneurysm-related reinterventions, sac growth and shrinkage, rupture, and mortality. Temporal subgroups were analyzed at 6 months and 3 years. Subgroup analysis w…",
+          "authors": "Filippini D, Obara MK, Prajiante Bertolino E, Fernandez MG, Pimentel-Junior D, et al.",
+          "journal": "J Vasc Surg",
+          "year": 2026,
+          "doi": "10.1016/j.jvs.2026.08.027",
+          "evLevel": "1a",
+          "subcat": "endo",
+          "field": "ns",
+          "id": "ns_42710601",
+          "citations": 1,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "41575421",
+          "title": "Neurosurgery for pediatric epilepsy: Evidence from a systematic review on neuropsychological, cognitive, and behavioral outcomes.",
+          "abstract": "[OBJECTIVE] This systematic review aimed to assess the neuropsychological, cognitive, and behavioral outcomes in children and adolescents with drug-resistant epilepsy undergoing resective surgery. While epilepsy surgery is often effective in achieving seizure control, post-operative outcomes across neuropsychological, cognitive and behavioral domains remain variable and require further investigation. [METHOD] Using advanced search terms, a systematic review of electronic databases was conducted, comprising PubMed, PsycINFO, and Scopus. Studies published from January 2010 to March 2025 were included if they involved pediatric patients (≤18 years) undergoing resective epilepsy surgery and reported pre- and/or postoperative neuropsychological, cognitive, or behavioral outcomes. Data were synt…",
+          "authors": "Chieffo DPR, Marfoli A, Liberati L, Arcangeli V, Moriconi F, et al.",
+          "journal": "Clin Neuropsychol",
+          "year": 2026,
+          "doi": "10.1080/13854046.2025.2609773",
+          "evLevel": "1a",
+          "subcat": "functional",
+          "field": "ns",
+          "id": "ns_41575421",
+          "citations": 1,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43122375",
+          "title": "Systematic Review on AI-Based Outcome Prediction in Ischemic Stroke Following Thrombectomy Using CT Imaging.",
+          "abstract": "[BACKGROUND] This systematic review evaluates artificial intelligence (AI)-based methodologies applied to computed tomography imaging across the mechanical thrombectomy pathway, from triage and occlusion detection to prognostic stratification and complication prediction, with a focus on predictive accuracy, explainability, and methodological quality, to provide an evidence-based framework for AI integration into acute stroke care. [METHODS] A structured search of PubMed and Scopus was conducted for clinical studies published between January 2021 and December 2025, reporting AI-based methodologies for ischemic stroke assessment or outcome prediction following mechanical thrombectomy. Eligible studies validated AI models using computed tomography-based imaging in patients undergoing mechanic…",
+          "authors": "Jiang Y, Chen Y, Mofatteh M, Yeo LLL, Li Z, et al.",
+          "journal": "Stroke",
+          "year": 2026,
+          "doi": "10.1161/STROKEAHA.126.057958",
+          "evLevel": "1a",
+          "subcat": "stroke",
+          "field": "ns",
+          "id": "ns_43122375",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42017659",
+          "title": "Comparison of Long and Short Stent Retrievers in Mechanical Thrombectomy for Acute Ischemic Stroke Due to Large Vessel Occlusion: A Systematic Review and Meta-Analysis.",
+          "abstract": "[BACKGROUND AND OBJECTIVES] Longer stent retrievers (SRs) may improve clot integration and increase first-pass reperfusion in large vessel occlusions. However, their association with higher complication rates, including intracranial hemorrhage (ICH), remains uncertain. This study evaluated the impact of SR length on angiographic and clinical outcomes in acute ischemic stroke patients undergoing mechanical thrombectomy. [METHODS] A systematic search was conducted in PubMed, Scopus, and Web of Science to identify studies comparing short (≤20 mm) vs long (>20 mm) SRs in mechanical thrombectomy for large vessel occlusion. Efficacy outcomes included first-pass complete reperfusion, first-pass successful reperfusion, final complete reperfusion, and final successful reperfusion. Safety outcomes i…",
+          "authors": "Scarramal JPL, Fernandes JVA, Cardoso LJC, Cabral Junior SG, Gonçalves OR, et al.",
+          "journal": "Neurosurgery",
+          "year": 2026,
+          "doi": "10.1227/neu.0000000000004034",
+          "evLevel": "1a",
+          "subcat": "stroke",
+          "field": "ns",
+          "id": "ns_42017659",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43251584",
+          "title": "Tenecteplase plus endovascular thrombectomy versus thrombectomy alone in large-vessel occlusion acute ischemic stroke: a meta-analysis of randomized controlled trials.",
+          "abstract": "[BACKGROUND] Tenecteplase (TNK) is increasingly used as an intravenous thrombolytic before endovascular thrombectomy (EVT) for acute ischemic stroke due to large-vessel occlusion (LVO), but its incremental benefit and safety remain uncertain. We performed a meta-analysis of randomized controlled trials (RCTs) evaluating TNK before EVT. [METHODS] PubMed, Scopus, Web of Science, and Cochrane Library were searched from inception through September 2026. We included RCTs comparing intravenous TNK before EVT with EVT alone or no TNK in patients with LVO acute ischemic stroke. The primary outcomes were functional independence (modified Rankin Scale [mRS] score 0-2) and excellent functional outcome (mRS 0-1) at 90 days. Secondary outcomes were symptomatic intracranial hemorrhage (sICH) and mortali…",
+          "authors": "Fayez Abbas O, Haddad R, Hamdy R, Saha R, Ghozy S, et al.",
+          "journal": "Neurol Res",
+          "year": 2026,
+          "doi": "10.1080/01616412.2026.2781351",
+          "evLevel": "1a",
+          "subcat": "endo",
+          "field": "ns",
+          "id": "ns_43251584",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43258050",
+          "title": "Tenecteplase versus alteplase within 4.5 hours before thrombectomy for ischemic stroke patients with large-vessel occlusion: a meta-analysis of randomized controlled trials.",
+          "abstract": "[BACKGROUND] Tenecteplase has emerged as an alternative to alteplase for intravenous thrombolysis before endovascular therapy (EVT) in acute ischemic stroke caused by large-vessel occlusion (LVO). However, randomized trials have reported inconsistent findings regarding angiographic and clinical outcomes. We performed a systematic review and meta-analysis of randomized controlled trials (RCTs) comparing tenecteplase with alteplase in this population. [METHODS] We systematically searched four databases through June 2026 for RCTs comparing intravenous tenecteplase versus alteplase administered within 4.5 h of symptom onset in adults with LVO undergoing planned EVT. The primary efficacy outcome was pre-thrombectomy reperfusion/recanalization. Secondary outcomes included 90-day excellent functi…",
+          "authors": "Abbas OF, Almarfadi A, Aljalawy F, Haddad R, Siam AM, et al.",
+          "journal": "Int J Neurosci",
+          "year": 2026,
+          "doi": "10.1080/00207454.2026.2785773",
+          "evLevel": "1a",
+          "subcat": "endo",
+          "field": "ns",
+          "id": "ns_43258050",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43251193",
+          "title": "Incidence of Contrast-Induced Encephalopathy following Endovascular Treatment of Unruptured Intracranial Aneurysms: A Systematic Review and Meta-Analysis.",
+          "abstract": "[BACKGROUND] Contrast-induced encephalopathy is a stroke-mimicking neurotoxic complication of neurointervention. Its frequency after aneurysm treatment remains uncertain because previous syntheses pooled diagnostic, thrombectomy, and ruptured-aneurysm populations, in which the diagnosis is confounded. [PURPOSE] To estimate the incidence of contrast-induced encephalopathy after endovascular treatment of unruptured intracranial aneurysms and to appraise reported associated factors. [DATA SOURCES] PubMed, Embase, and the Cochrane Library were searched from inception to April 15, 2026, supplemented by citation searching. [STUDY SELECTION] Observational cohorts of 10 or more adults undergoing endovascular treatment of unruptured intracranial aneurysms that reported contrast-induced encephalopat…",
+          "authors": "Gonçalves OR, de Sousa Fernandes LR, Vieira Nunes Porto LF, Teixeira Coimbra FW, Manuel AAJ, et al.",
+          "journal": "AJNR Am J Neuroradiol",
+          "year": 2026,
+          "doi": "10.3174/ajnr.A9785",
+          "evLevel": "1a",
+          "subcat": "endo",
+          "field": "ns",
+          "id": "ns_43251193",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        }
+      ],
+      "popular": [
+        {
+          "pmid": "41432018",
+          "title": "New Definition for Postoperative Spine Infection (PSI): From the Workgroup of the Musculoskeletal Infection Society (MSIS) and the European Bone and Joint Infection Society (EBJIS).",
+          "abstract": "[STUDY DESIGN] Modified Delphi consensus process. [OBJECTIVE] To establish a standardized, consensus-driven definition for postoperative spine infection (PSI) for research, diagnosis, and management. [SUMMARY OF BACKGROUND DATA] Postoperative infection is a devastating and common complication following spine surgery. Rates of PSI in the literature range from 0% to over 20% depending on surgical indication and invasiveness. Despite the implications of PSI, there is no universally accepted diagnostic standard or consensus definition for infection following spine surgery, hindering research and treatment of this challenging clinical condition. [METHODS] A multispecialty workgroup convened by the Musculoskeletal Infection Society (MSIS) conducted a systematic literature review. Using data from…",
+          "authors": "Shaw JD, Nelson SB, Simpfendorfer C, Berbari EF, Henry MW, et al.",
+          "journal": "Spine (Phila Pa 1976)",
+          "year": 2025,
+          "doi": "10.1097/BRS.0000000000005604",
+          "evLevel": "1a",
+          "subcat": "spine",
+          "field": "ns",
+          "id": "ns_41432018",
+          "citations": 14,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new",
+            "pop"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "41992448",
+          "title": "Angiopep-2-decorated bacterial outer membrane vesicles penetrate the blood-brain barrier for glioblastoma chemo-immunotherapy.",
+          "abstract": "Glioblastoma (GBM) therapy remains one of the most formidable challenges in oncology because of the blood-brain barrier (BBB), immunosuppressive tumor microenvironment, and drug resistance. To overcome these challenges, we designed engineered angiopep-2-decorated bacterial outer membrane vesicles for targeted drug delivery across the BBB. Using a novel autotransporter-based (AIDA-I) genetic engineering approach, we developed a novel platform via straightforward genetic modification of",
+          "authors": "Shah PT, Lou Z, Zhu X, Jin W, Chen C, et al.",
+          "journal": "Drug Deliv",
+          "year": 2026,
+          "doi": "10.1080/10717544.2026.2660007",
+          "evLevel": "3",
+          "subcat": "tumor",
+          "field": "ns",
+          "id": "ns_41992448",
+          "citations": 10,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new",
+            "pop"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        }
+      ]
+    },
+    "bmi": {
+      "new": [
+        {
+          "pmid": "42914132",
+          "title": "Electrode-Modiolar Distance as a Determinant of Cochlear Implant Performance: A Systematic Review and Meta-Analysis.",
+          "abstract": "[OBJECTIVE] To quantify the relationship between electrode-modiolar distance (EMD) and cochlear implant (CI) performance across speech/perceptual, electrophysiological and programming outcomes and to characterize the dose-response effect of EMD. [METHODS] A systematic search of PubMed/MEDLINE, Embase, Scopus, Web of Science and Cochrane CENTRAL was conducted in accordance with PRISMA guidelines. Human studies reporting CT- or CBCT-derived EMD and CI outcomes were included. Effect sizes were transformed to odds ratios (ORs) and pooled using random-effects models. Subgroup, sensitivity and dose-response analyses were performed. Heterogeneity was assessed using I [RESULTS] Twenty-one studies comprising approximately 1181 implanted ears were included. Reduced EMD was associated with significan…",
+          "authors": "Das K N, Sharma V, Manoj S, Goyal A",
+          "journal": "Clin Otolaryngol",
+          "year": 2026,
+          "doi": "10.1111/coa.70183",
+          "evLevel": "1a",
+          "subcat": "device",
+          "field": "bmi",
+          "id": "bmi_42914132",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43204901",
+          "title": "Structure-guided diffusion model for EEG-based visual cognition reconstruction.",
+          "abstract": "",
+          "authors": "Lian Y, Cang Y, Hu P, He Y, Shi L",
+          "journal": "J Neural Eng",
+          "year": 2026,
+          "doi": "10.1088/1741-2552/aed046",
+          "evLevel": "3",
+          "subcat": "eeg",
+          "field": "bmi",
+          "id": "bmi_43204901",
+          "citations": 2,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42610205",
+          "title": "Enhancing Motor Imagery Decoding for Stroke Patients Using Data Augmentation and Transfer Learning.",
+          "abstract": "This study proposes an innovative WalkBCI real-time motor imagery brain-computer interface system to solve the problems of time-consuming model calibration and low EEG decoding accuracy in stroke patients because of individual differences. WalkBCI integrates generative adversarial networks and transfer-learning techniques to generate motor imagery feature data via RM-GAN using the resting data of target subjects, which shortens the time of calibration data acquisition and reduces patient fatigue. Meanwhile, the system enhances classification performance by combining source domain data during transfer learning optimization. The system is evaluated in both offline and online experiments to assess its practicality and stability. The study results show that WalkBCI outperformed traditional met…",
+          "authors": "Xu F, Sun Y, Lun Z, Zhao P, Zhang Z, et al.",
+          "journal": "Int J Neural Syst",
+          "year": 2026,
+          "doi": "10.1142/S0129065726500516",
+          "evLevel": "3",
+          "subcat": "eeg",
+          "field": "bmi",
+          "id": "bmi_42610205",
+          "citations": 1,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42899621",
+          "title": "ADHDeepNet: an explainable framework for EEG-based ADHD detection from raw signals.",
+          "abstract": "Attention deficit hyperactivity disorder (ADHD) is a common brain disorder in children that can persist into adulthood, affecting social, academic, and career life. Early diagnosis is crucial for managing these impacts on patients and the healthcare system, but is often labor-intensive and time-consuming. This paper presents ADHDeepNet, a deep learning framework for classification of ADHD and healthy control (HC) participants from electroencephalogram (EEG) signals. The model combines temporal-spatial characterization, attention-based feature recalibration, and explainability analyses while operating directly on segmented EEG recordings. The model was trained and validated on a dataset of 121 participants (61 ADHD, 60 HCs) using nested 10-fold outer/2-fold inner subject-wise cross-validati…",
+          "authors": "Amini A, Alijanpour M, Latifi B, Nasrabadi AM",
+          "journal": "Biomed Phys Eng Express",
+          "year": 2026,
+          "doi": "10.1088/2057-1976/aeb67a",
+          "evLevel": "3",
+          "subcat": "eeg",
+          "field": "bmi",
+          "id": "bmi_42899621",
+          "citations": 1,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43192197",
+          "title": "Modeling of intracortical microwire electrodes for brain-machine interfaces.",
+          "abstract": "",
+          "authors": "Jaylani R, McConchie S, Squires HF, Goris T, Jun Jung Y, et al.",
+          "journal": "J Neural Eng",
+          "year": 2026,
+          "doi": "10.1088/1741-2552/aececf",
+          "evLevel": "3",
+          "subcat": "device",
+          "field": "bmi",
+          "id": "bmi_43192197",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42759576",
+          "title": "TopoAdapter: A plug-and-play multi-hop topology adapter for MI-EEG decoding.",
+          "abstract": "[BACKGROUND] Motor imagery electroencephalography (MI-EEG) decoding is limited by low signal-to-noise ratio, non-stationarity, inter-subject variability, and small calibration sets. Lightweight decoders are attractive for online BCI but often learn channel relations only from limited training data. [NEW METHOD] We introduce TopoAdapter, a plug-and-play input module that injects a fixed electrode-layout prior into existing EEG backbones. It builds a physical electrode graph from the montage, computes cumulative multi-hop channel-to-neighborhood contrasts, and adds a learnable low-amplitude residual while preserving input shape. [RESULTS] Under an aligned 500-epoch, five-seed ATCNet protocol, mean accuracy changes were +1.17 and +0.13 percentage points on the BCI Competition IV-2a and Zhou20…",
+          "authors": "Cai Y, Guo Q, Lin X",
+          "journal": "J Neurosci Methods",
+          "year": 2026,
+          "doi": "10.1016/j.jneumeth.2026.110909",
+          "evLevel": "3",
+          "subcat": "device",
+          "field": "bmi",
+          "id": "bmi_42759576",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42333671",
+          "title": "Discrete Wavelet Convolution for Learnable Time-Frequency Representation with Application to Seizure Prediction.",
+          "abstract": "Accurate and adaptive time-frequency representation is essential for analyzing nonstationary signals in critical applications, such as epileptic seizure prediction utilizing electroencephalogram (EEG) data. However, existing deep learning approaches often suffer from two major limitations: the reliance on fixed, nonadaptive feature extraction methods and the lack of model interpretability. To bridge these gaps, we propose Adaptive Discrete Wavelet Convolution (ADWConv), a general-purpose trainable multi-level wavelet decomposition front-end, with validation in an end-to-end seizure prediction framework. ADWConv parameterizes the low-frequency and high-frequency filters within each decomposition level and decouples their kernel shapes from level-specific scaling factors, enabling task-relat…",
+          "authors": "Lu W, Li H, Liu G, Li Y, Zhou W",
+          "journal": "Int J Neural Syst",
+          "year": 2026,
+          "doi": "10.1142/S0129065726500498",
+          "evLevel": "3",
+          "subcat": "eeg",
+          "field": "bmi",
+          "id": "bmi_42333671",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "41989905",
+          "title": "Zero-Calibration MI Decoding via Self-Supervised Representation and Ensemble Learning.",
+          "abstract": "[OBJECTIVE] Motor Imagery (MI) is a core task in brain-computer interface (BCI) research. Zero-calibration MI decoding, which eliminates the need for training subject-specific models, significantly reduces data annotation and training time, thus attracting widespread attention. However, this paradigm demands a higher level of precision in extracting invariant features. [METHODS] This study proposes an efficient strategy that combines self-supervised representation learning with supervised classification learning to accurately extract intrinsic invariant features from EEG signals. Specifically, through random masking and feature reconstruction mechanisms, the encoder performs self-supervised learning to uncover universal EEG signal features. Additionally, an ensemble learning classifier is …",
+          "authors": "Li Y, Su D, Wang X, Wei F, Zhao H, et al.",
+          "journal": "IEEE Trans Biomed Eng",
+          "year": 2027,
+          "doi": "10.1109/TBME.2026.3681334",
+          "evLevel": "3",
+          "subcat": "eeg",
+          "field": "bmi",
+          "id": "bmi_41989905",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        }
+      ],
+      "popular": [
+        {
+          "pmid": "40449519",
+          "title": "Attention-driven deep learning framework for EEG analysis in ADHD detection.",
+          "abstract": "Attention Deficit Hyperactivity Disorder (ADHD) is a neurodevelopmental disorder that affects cognitive functions such as attention, impulse control, and executive functioning. Electroencephalography (EEG) has been widely explored as a noninvasive method for identifying abnormal brain activity patterns associated with ADHD. This study proposes an",
+          "authors": "Ahire NK",
+          "journal": "Appl Neuropsychol Child",
+          "year": 2025,
+          "doi": "10.1080/21622965.2025.2512919",
+          "evLevel": "3",
+          "subcat": "eeg",
+          "field": "bmi",
+          "id": "bmi_40449519",
+          "citations": 11,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 1,
+          "tags": [
+            "new",
+            "pop"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        }
+      ]
+    },
+    "robot": {
+      "new": [
+        {
+          "pmid": "42226633",
+          "title": "\"Stepping forward\" wearable overground exoskeletons can improve gait and balance in people with cerebral palsy: a systematic review with meta-analysis.",
+          "abstract": "[PURPOSE] This review evaluates the effects of wearable overground exoskeleton-assisted therapy for people with cerebral palsy. [MATERIALS AND METHODS] Following PRISMA guidelines, Medline, PsychInfo, Embase, Scopus, Web of Science, and CINAHL, were searched in July 2025. Inclusion criteria were studies of participants with cerebral palsy of any age or severity, using overground robotic exoskeletons, measuring any outcomes of impairment, function, participation and user experience data. Conference abstracts, proof of concept studies, and non-English studies were excluded. Study quality was evaluated using the QualSyst Tool. Meta-analyses were conducted in R v4.5.0. [RESULTS] Twenty-one studies of overall good quality met inclusion criteria, with 241 participants (median age 9.6 years, rang…",
+          "authors": "Postol N, Chiu D, Bobby-Joy W, Webb A, Sadozai I, et al.",
+          "journal": "Disabil Rehabil",
+          "year": 2026,
+          "doi": "10.1080/09638288.2026.2679901",
+          "evLevel": "1a",
+          "subcat": "rehab",
+          "field": "robot",
+          "id": "robot_42226633",
           "citations": 3,
           "altmetric": 0,
           "news_count": 0,
@@ -24,20 +457,20 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "41571461",
-          "title": "Safety and clinical outcomes of mechanical thrombectomy for acute stroke in pregnant patients: a systematic review.",
-          "abstract": "Mechanical thrombectomy (MT) is an established and guideline-endorsed treatment for acute ischemic stroke (AIS) due to large vessel occlusion. Intravenous thrombolysis (IVT) with alteplase remains the first-line therapy within the approved time window, often used alone or as a bridging strategy before MT. However, both interventions have been systematically understudied in pregnant patients, as this population has been excluded from most pivotal clinical trials. This systematic review critically evaluates the procedural feasibility, safety, and maternal-fetal outcomes of MT in pregnant patients experiencing AIS. A comprehensive literature search using PubMed, Embase, and Web of Science yielded 16 studies encompassing 26 cases. In 20 of these, the occlusions involved the M1 segment of the m…",
-          "authors": "Calisaya-Madariaga IG, Carbajal-Galarza M, Castillo-Granda JI, Abanto-Florez LM, Navarro Salcedo MF, et al.",
-          "journal": "J Neurointerv Surg",
+          "pmid": "42335365",
+          "title": "Therapeutic Benefits of Robot-Assisted Gait Training in Individuals With Spinal Cord Injury: A Systematic Review and Meta-Analysis.",
+          "abstract": "[BACKGROUND AND PURPOSE] To assess the efficacy of robot-assisted gait training (RAGT) in individuals with spinal cord injury, with a focus on motor function, quality of life (QoL), activities of daily living (ADL), cardiopulmonary function, psychological function, and bowel function. [METHODS] Seven databases were searched from inception to March 26, 2025. The risk of bias and evidence certainty (The Grading of Recommendations Assessment, Development and Evaluation) were assessed. Effect sizes were reported as mean differences (MDs) or standardized mean differences (SMDs). Subgroup analyses were performed based on injury severity (The American Spinal Injury Association), exoskeleton type, intervention duration, and duration of injury (DOI). [RESULTS] In total, 37 studies met eligibility c…",
+          "authors": "Sun YT, Xiang XN, Peng JL, Liu Y, Zhang JY, et al.",
+          "journal": "J Neurol Phys Ther",
           "year": 2026,
-          "doi": "10.1136/jnis-2025-024431",
+          "doi": "10.1097/NPT.0000000000000570",
           "evLevel": "1a",
-          "subcat": "stroke",
-          "field": "ns",
-          "id": "ns_41571461",
+          "subcat": "rehab",
+          "field": "robot",
+          "id": "robot_42335365",
           "citations": 1,
           "altmetric": 0,
           "news_count": 0,
@@ -46,20 +479,20 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "42946477",
-          "title": "Endovascular recanalization versus medical therapy for symptomatic non-acute intracranial artery occlusion: a systematic review and meta-analysis.",
-          "abstract": "[BACKGROUND] The benefit-risk profile of endovascular recanalization for symptomatic intracranial arterial occlusion beyond 24 hours remains uncertain across clinically distinct presentations. [METHODS] We systematically reviewed comparative studies of endovascular recanalization plus best medical therapy (BMT) versus BMT alone in adults treated >24 hours after symptom onset or last known well. Four databases were searched through July 15, 2026. Random-effects meta-analyses separated adjusted from unadjusted estimates; subgroup analyses examined vascular territory, clinical phenotype, and occlusion etiology. [RESULTS] 15 observational studies involving 2724 participants were included; no eligible randomized trials were identified. Endovascular treatment was associated with higher odds of 9…",
-          "authors": "Ren H, Zhang J, Han J, Li W",
-          "journal": "J Neurointerv Surg",
+          "pmid": "42966255",
+          "title": "Artificial intelligence for video-based assessment of surgical performance in robot-assisted minimally invasive surgery in real operative settings: a systematic review.",
+          "abstract": "[BACKGROUND] Robot-assisted minimally invasive surgery requires specific skills of the surgeon beyond the mastery of conventional laparoscopic techniques. However, efficient and objective methods for evaluating these skills remain limited. Artificial intelligence (AI) offers potential for a more objective, video-based performance assessment. This systematic review aims to evaluate the current evidence of using AI for evaluation of surgical skill in real robotic surgery and outline potential avenues for future research. [METHODS] We systematically searched Ovid Medline, Embase, Clarivate Web of Science, ERIC Institute of Education Sciences and Scopus databases from inception to 10 July 2025, for studies evaluating AI-based technical skill assessment using videos of robot-assisted surgery pe…",
+          "authors": "Tang J, Rodriguez AM, Uğur E, Schijven MP",
+          "journal": "Int J Med Inform",
           "year": 2026,
-          "doi": "10.1136/jnis-2026-026263",
+          "doi": "10.1016/j.ijmedinf.2026.106776",
           "evLevel": "1a",
-          "subcat": "endo",
-          "field": "ns",
-          "id": "ns_42946477",
+          "subcat": "surgical",
+          "field": "robot",
+          "id": "robot_42966255",
           "citations": 0,
           "altmetric": 0,
           "news_count": 0,
@@ -68,135 +501,20 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "43231197",
-          "title": "Intraoperative Imaging Modality and Approach-Related Neurologic Complications Following Prone Transpsoas Lateral Lumbar Interbody Fusion: A Systematic Review, Proportional Meta-Analysis, and Institutional Experience.",
-          "abstract": "Study DesignSystematic Review.ObjectivesProne lateral lumbar interbody fusion (pLLIF) is increasingly adopted. Although early experience is encouraging, approach-related neurological complications remain a concern, and the role of intraoperative imaging guidance in mitigating them is uncharacterized. We performed a systematic review and proportional meta-analysis of postoperative neurological complications by imaging modality, while incorporating a navigation-assisted institutional cohort.MethodsPubMed and Embase were searched through May 2026 for studies reporting pLLIF outcomes and specifying the intraoperative imaging modality. Random-effects proportional meta-analyses estimated pooled complication rates by imaging modality. A retrospective navigation-assisted institutional cohort was i…",
-          "authors": "Masoud AK, Kim H, Ammanuel SG, Schmidt BT",
-          "journal": "Global Spine J",
+          "pmid": "43185484",
+          "title": "Ethical, safety and regulatory challenges of increasing automation in robotic surgery.",
+          "abstract": "[PURPOSE OF REVIEW] Robotic surgery is rapidly progressing from conventional telemanipulation towards increasingly sophisticated systems incorporating computer vision, artificial intelligence (AI), machine learning and autonomous task execution. Increasing autonomy has potential to improve surgical precision, consistency and efficiency; however, it also introduces new ethical, patient-safety and regulatory challenges. A literature search was performed using keywords concerning autonomous and robot-assisted surgery, surgical AI, patient safety, ethics, human factors, liability, cybersecurity and medical-device regulation. [RECENT FINDINGS] Included studies, reviews, ethical analyses and regulatory guidance addressing robotic or autonomous surgical systems. Current evidence indicates that hi…",
+          "authors": "Collins JW, Ueki H",
+          "journal": "Curr Opin Urol",
           "year": 2026,
-          "doi": "10.1177/21925682261518121",
-          "evLevel": "1a",
-          "subcat": "spine",
-          "field": "ns",
-          "id": "ns_43231197",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43018511",
-          "title": "Left Atrial Appendage Closure in Patients Considered Unsuitable for Oral Anticoagulation: Randomized Outcomes Through 5 Years in ASAP-TOO.",
-          "abstract": "[BACKGROUND] Oral anticoagulation (OAC) use in atrial fibrillation is suboptimal due to real or perceived bleeding risks. Left atrial appendage closure (LAAC) is an alternative to OAC, but pivotal trials used OAC comparators. [OBJECTIVES] The study sought to assess the long-term safety and effectiveness of LAAC in patients deemed unsuitable for OAC. [METHODS] The ASAP-TOO trial was a multinational randomized trial of patients with atrial fibrillation, CHA [RESULTS] Enrollment stopped early because of slow accrual, accentuated by the COVID-19 pandemic: only 481 patients were randomized (320 LAAC, 161 control treatment) and withdrawal was significant (7.8% LAAC, 24.2% control treatment), with disparate follow-up durations (median 876 days and 440.1 total patient-years of follow-up for contro…",
-          "authors": "Reddy VY, Buchbinder M, Nair DG, Issa ZF, Betts TR, et al.",
-          "journal": "J Am Coll Cardiol",
-          "year": 2026,
-          "doi": "10.1016/j.jacc.2026.10.007",
-          "evLevel": "1b",
-          "subcat": "stroke",
-          "field": "ns",
-          "id": "ns_43018511",
-          "citations": 2,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43018504",
-          "title": "Comparison of Outcomes Between Men and Women Treated With Left Atrial Appendage Closure or Oral Anticoagulation After Catheter Ablation for Atrial Fibrillation: An OPTION Subanalysis.",
-          "abstract": "[BACKGROUND] Women sex is an established, nonmodifiable risk factor for adverse outcomes in patients with atrial fibrillation (AF). Left atrial appendage closure (LAAC) has been proposed as an alternative to oral anticoagulation (OAC) for stroke prevention in patients with AF; however, there are limited data on sex-based outcomes of LAAC following catheter ablation. [OBJECTIVES] This study sought to compare outcomes of LAAC vs OAC after AF ablation in men and women. [METHODS] Patients with AF and CHA [RESULTS] The study included 1,053 men and 546 women. LAAC and OAC demonstrated comparable primary efficacy events in men (HR: 0.96; 95% CI: 0.56-1.65; P = 0.88) and women (HR: 0.81; 95% CI: 0.41-1.62; P = 0.55), with no treatment-by-sex interaction (P interaction = 0.71). Procedural complicat…",
-          "authors": "Mdaihly M, Phillips KP, Tabaja C, Nair D, Saliba WI, et al.",
-          "journal": "J Am Coll Cardiol",
-          "year": 2026,
-          "doi": "10.1016/j.jacc.2026.09.011",
-          "evLevel": "1b",
-          "subcat": "stroke",
-          "field": "ns",
-          "id": "ns_43018504",
-          "citations": 2,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "41974576",
-          "title": "Extending the time window for intravenous tenecteplase in patients with distal medium vessel occlusions stroke: study protocol and rationale.",
-          "abstract": "[BACKGROUND] The TRACE III trial showed that for patients with large arterial occlusion presenting 4.5-24 hours of symptom occurrence and a salvageable penumbra on perfusion imaging, intravenous tenecteplase (TNK) thrombolysis is safe and can significantly improve patient outcomes in cases where endovascular thrombectomy is not feasible. However, it is currently unknown whether intravenous TNK thrombolysis beyond 4.5 hours can improve the outcomes of subjects with distal medium vessel occlusion (MeVO). [OBJECTIVE] To determine the safety and effectiveness of extended window TNK thrombolysis for MeVO stroke. [METHODS AND DESIGN] Extending the Time Window for Intravenous TNK in Patients with Distal Medium Vessel Occlusions Stroke (TNK-MeVO) is a prospective, randomised, controlled, multicent…",
-          "authors": "Jing X, Nogueira RG, Nguyen T, Abdalkader M, Al-Qudah AM, et al.",
-          "journal": "Stroke Vasc Neurol",
-          "year": 2026,
-          "doi": "10.1136/svn-2025-004727",
-          "evLevel": "1b",
-          "subcat": "stroke",
-          "field": "ns",
-          "id": "ns_41974576",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43158146",
-          "title": "Impact of Baseline Clinical Severity on Outcomes of Intra-Arterial Tenecteplase After Successful Endovascular Therapy: A Secondary Analysis of the ANGEL-TNK Trial.",
-          "abstract": "[BACKGROUND] Intra-arterial tenecteplase (IA-TNK) after endovascular thrombectomy may improve outcomes in patients with large vessel occlusion. However, whether its efficacy varies by baseline stroke severity remains unclear. [METHODS] This prespecified secondary analysis of the ANGEL-TNK trial (Intrarterial Tenecteplase for Acute Stroke After Successful Endovascular Therapy: The ANGEL-TNK Randomized Clinical Trial) trial included patients with anterior circulation large vessel occlusion who achieved successful reperfusion within 4.5 to 24 hours of symptom onset. Patients were randomized 1:1 to receive IA-TNK or standard medical management and stratified into non-severe stroke (baseline National Institutes of Health Stroke Scale [NIHSS]<16) and severe stroke subgroups (NIHSS ≥16). The prim…",
-          "authors": "Tong X, Zhou Q, Zhang H, Luo G, Song L, et al.",
-          "journal": "J Am Heart Assoc",
-          "year": 2026,
-          "doi": "10.1161/JAHA.126.052397",
-          "evLevel": "1b",
-          "subcat": "stroke",
-          "field": "ns",
-          "id": "ns_43158146",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        }
-      ],
-      "popular": []
-    },
-    "bmi": {
-      "new": [
-        {
-          "pmid": "43148188",
-          "title": "BCI-sift: an automated feature selection toolbox for brain-computer interface applications.",
-          "abstract": "",
-          "authors": "Offenberg EC, Keller D, Vansteensel MJ, Freudenburg ZV, Ramsey NF, et al.",
-          "journal": "J Neural Eng",
-          "year": 2026,
-          "doi": "10.1088/1741-2552/aecaff",
+          "doi": "10.1097/MOU.0000000000001455",
           "evLevel": "3",
-          "subcat": "device",
-          "field": "bmi",
-          "id": "bmi_43148188",
+          "subcat": "surgical",
+          "field": "robot",
+          "id": "robot_43185484",
           "citations": 1,
           "altmetric": 0,
           "news_count": 0,
@@ -205,223 +523,42 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "43227469",
-          "title": "A Decade of cEEGrid: Technology and Applications.",
-          "abstract": "cEEGrid, a C-shaped flexible electrode array worn around the ear, has been applied across auditory, cognitive, brain-computer interface, clinical, and sleep applications. We ask what cEEGrid measures, how reliably it does so, and what separates laboratory feasibility from real-world use.&#xD;Approach. In this scoping review and quantitative methodological audit, we examined 67 studies using cEEGrid or its direct variants. We assessed acquisition hardware, analysis algorithms, and conventions for channel naming, montages, and re-referencing, and compared reported performance with simultaneously recorded reference systems when paired data were available.&#xD;Main results. Under controlled conditions, cEEGrid detected most target EEG signals, and also non-EEG signals like eye movements, heart…",
-          "authors": "Gou B, Song Z, Pedersen M, Sowman P",
-          "journal": "J Neural Eng",
+          "pmid": "42833157",
+          "title": "How resistive ankle exoskeleton training affects walking outcomes in cerebral palsy.",
+          "abstract": "[BACKGROUND] Improving walking ability is a central goal in the clinical management of cerebral palsy (CP). The objective of this study was to assess how gait training with a resistive ankle exoskeleton affects walking performance in individuals with CP. [METHODS] Sixteen ambulatory individuals (GMFCS levels I-III) with CP between the ages of 8 and 21 completed the study. Participants completed a pre-training assessment and then 12 sessions of treadmill-based gait training with the Biomotum Spark ankle exoskeleton providing plantarflexor resistance with plantar-pressure biofeedback. Outcomes were assessed during walking without ankle resistance before, and at follow-up visits within one week and three weeks after training. [FINDINGS] Ankle-resisted gait training had a positive effect on mo…",
+          "authors": "Lerner ZF, Traines JA, Sutoris GR, Browning RC, Jayaraman A",
+          "journal": "Clin Biomech (Bristol)",
           "year": 2026,
-          "doi": "10.1088/1741-2552/aed24f",
-          "evLevel": "3",
-          "subcat": "device",
-          "field": "bmi",
-          "id": "bmi_43227469",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43159754",
-          "title": "Biophysical modeling reveals how recording geometry shapes representations of cortical activity.",
-          "abstract": "",
-          "authors": "Díaz-Montiel AA, Willis JA, Unal G, Abrego AM, Kajikawa Y, et al.",
-          "journal": "J Neural Eng",
-          "year": 2026,
-          "doi": "10.1088/1741-2552/aecc71",
-          "evLevel": "3",
-          "subcat": "device",
-          "field": "bmi",
-          "id": "bmi_43159754",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "42567157",
-          "title": "Deep learning-based control of electrically evoked activity in human visual cortex.",
-          "abstract": "Visual cortical prostheses offer a promising path to sight restoration, but current systems elicit crude, variable percepts and rely on manual electrode-by-electrode calibration that does not scale. These limitations reflect a deeper challenge: electrical microstimulation evokes nonlinear, state-dependent population responses in the human visual cortex, complicating the link between stimulation and perception. Here, we present a deep learning framework that leverages a bidirectional cortical implant to causally shape stimulation-evoked population activity in the human visual cortex. The framework, trained on trial-resolved neural recordings, supports two complementary control strategies: a learned inverse network for real-time stimulation synthesis and a gradient-based optimizer for precis…",
-          "authors": "Moure P, Granley J, Grani F, Soo L, Lozano A, et al.",
-          "journal": "Neuron",
-          "year": 2026,
-          "doi": "10.1016/j.neuron.2026.07.006",
-          "evLevel": "3",
-          "subcat": "device",
-          "field": "bmi",
-          "id": "bmi_42567157",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43239912",
-          "title": "Implantable bioelectronic medicine for spinal cord injury.",
-          "abstract": "A device that monitors and modulates pelvic function in mobile rodents is a step toward restorative neuroprosthetics.",
-          "authors": "Phillips AA, Courtine G",
-          "journal": "Science",
-          "year": 2026,
-          "doi": "10.1126/science.aen8494",
-          "evLevel": "3",
-          "subcat": "device",
-          "field": "bmi",
-          "id": "bmi_43239912",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43071990",
-          "title": "BCI-FIT: feasibility of a customization protocol for communication brain-computer interface systems.",
-          "abstract": "",
-          "authors": "Peters B, Klee D, Kinsella M, Hendin Y, Lawhead M, et al.",
-          "journal": "J Neural Eng",
-          "year": 2026,
-          "doi": "10.1088/1741-2552/aec594",
-          "evLevel": "3",
-          "subcat": "eeg",
-          "field": "bmi",
-          "id": "bmi_43071990",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43227463",
-          "title": "Recording-Specific Association Between Within-Class Riemannian Dispersion and Motor-Imagery EEG Decodability.",
-          "abstract": "To test whether within-class Riemannian dispersion is associated with motor-imagery electroencephalography (EEG) decodability when geometry and accuracy are estimated from disjoint trials.&#xD;Approach: We estimated within-participant associations between dispersion (W) and balanced accuracy (BA), adjusting for measured class-centroid separation. We varied trial overlap at matched counts, then increased the training set with geometry and scoring trials fixed.&#xD;Main results: In WBCIC-SHU (50 participants, 750 blocks), sharing trials strengthened the negative association under a fixed decoder trained on other blocks. The shared-minus-disjoint slope difference was -0.46 [-0.80, -0.12] BA percentage points per within-participant standard deviation of W (95% interval). In Ma2022 (24 particip…",
-          "authors": "Li X, Zhou R",
-          "journal": "J Neural Eng",
-          "year": 2026,
-          "doi": "10.1088/1741-2552/aed24e",
-          "evLevel": "3",
-          "subcat": "eeg",
-          "field": "bmi",
-          "id": "bmi_43227463",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43223330",
-          "title": "Comparing working memory and neural decoding accuracy among older adults with decades of Tai Chi experience: A pilot electroencephalography study.",
-          "abstract": "[BACKGROUND] Tai Chi, a mind-body exercise, is associated with improved cognitive health among older adults. However, because most research focus on short-term intervention, and neural adaptations underlying decades of sustained practice remain poorly understood. [PURPOSE] This study examined whether long-term Tai Chi practice is associated with experience-related differences in load-dependent neural differentiation during a working memory task. [METHODS] Twenty-three Yang-style Tai Chi practitioners categorized into three experience groups: Novice (3-12 months, n = 7), Master (10-30 years, n = 8), and Top Master (>30 years, n = 8). Participants performed visual n-back tasks (0-back, 1-back, and 2-back) during continuous electroencephalography (EEG) recording. Behavioral performance (react…",
-          "authors": "Hui SS, Wan JH, Shum YH, Chin EC, Tse CY, et al.",
-          "journal": "Complement Ther Med",
-          "year": 2026,
-          "doi": "10.1016/j.ctim.2026.103528",
-          "evLevel": "3",
-          "subcat": "eeg",
-          "field": "bmi",
-          "id": "bmi_43223330",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        }
-      ],
-      "popular": []
-    },
-    "robot": {
-      "new": [
-        {
-          "pmid": "43216395",
-          "title": "AI integration and clinical adoption patterns: A bibliometric analysis of robotic surgery training trends in obstetrics and gynaecology (2006-2025).",
-          "abstract": "[OBJECTIVE] Our study provides a systematic bibliometric analysis of research on robot-assisted surgery (RAS) training from 2006 to 2025. We aim to identify evolving trends, key contributors, and thematic shifts relevant to clinical practice and surgical education. [METHODS] We retrieve literature published between January 1, 2006, and December 31, 2025, from Web of Science and Scopus. Using R (bibliometrix) and VOSviewer, we examine publication trends, geographic and institutional collaborations, journal distributions, co-citation networks, and keyword evolution. [RESULTS] We include a total of 7907 articles. Annual publications grow exponentially from 73 in 2006 to 1350 in 2025. The United States leads in research output (35.5%), with China and several European countries following. Resea…",
-          "authors": "Liu Y, Ni B, Chen H, Zhang H, He M",
-          "journal": "Best Pract Res Clin Obstet Gynaecol",
-          "year": 2026,
-          "doi": "10.1016/j.bpobgyn.2026.102805",
-          "evLevel": "3",
-          "subcat": "surgical",
-          "field": "robot",
-          "id": "robot_43216395",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43223610",
-          "title": "Plastic Surgery at the Edge of Autonomy: Innovation, Identity, and Irreversibility.",
-          "abstract": "The advent and evolution of artificial intelligence (AI) and robotics continue to transform plastic surgery and redefine the surgeon's role. These technologies have become widely embedded across the spectrum of surgical care, revealing a new set of challenges that are less technical and more ethical, regulatory, and philosophical. This paper reviews the current state of AI and robotics in plastic and reconstructive surgery (PRS), examines the trajectory from assistive to autonomous function through the levels of autonomy, and draws on analogies from self-driving vehicles and autonomous laboratories to contextualize the pace and limits of this transition. We then address the structural gaps that the technology has exposed, such as informed consent frameworks that may not be designed with AI…",
-          "authors": "Ranellone NS, Hernández ARDR, Scott BB, Shuck J, Nachbar JM, et al.",
-          "journal": "J Reconstr Microsurg",
-          "year": 2026,
-          "doi": "10.1055/a-3033-0410",
-          "evLevel": "3",
-          "subcat": "surgical",
-          "field": "robot",
-          "id": "robot_43223610",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43237852",
-          "title": "Reachable Workspace Dexterity Analysis and Capability Map-Guided Compliant Control for Dual-Arm Rehabilitation Robots.",
-          "abstract": "To address the issues of boundary singular impacts and kinematic degradation in dual-arm upper-limb rehabilitation robots during human-robot interaction, this paper proposes a compliant control method based on spatial dexterity modeling and kinematic capability-map guidance. The study first proposes a Multi-dimensional Rehabilitation Dexterity Index (DMRDI) and, combined with a 3D voxel grid method, constructs a dual-arm kinematic capability map to identify a high-dexterity robot task layer and reference seated alignment under nominal embracing geometry, increasing the median dexterity in the core domain by 119.4%. Building upon this, a Cartesian impedance control strategy is designed, integrating tangential effective force-aware assist-as-needed (AAN) control and overload-triggered variab…",
-          "authors": "Yang X, Gu B, Wang Z, Jiang Q, Guo S",
-          "journal": "Biomimetics (Basel)",
-          "year": 2026,
-          "doi": "10.3390/biomimetics11120936",
+          "doi": "10.1016/j.clinbiomech.2026.106987",
           "evLevel": "3",
           "subcat": "rehab",
           "field": "robot",
-          "id": "robot_43237852",
+          "id": "robot_42833157",
+          "citations": 1,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43052666",
+          "title": "From Experience to Precision: The Role of Artificial Intelligence and Robot-Assisted Surgery in Modern Precision Medicine.",
+          "abstract": "With the development of precision medicine, the demand for precision, personalization, minimal invasiveness, and intelligentization in surgical operations has become increasingly prominent. Traditional surgeries, which rely on the experience of doctors, have limitations in lesion localization, operational accuracy, and real-time monitoring, making it difficult to meet clinical needs. Here, we systematically review the application value and implementation paths of artificial intelligence (AI) and robot-assisted surgical technologies in promoting the surgical precision and clinical effects. By systematically expounding the basic principles and clinical applications, it reveals AI has significant advantages in improving surgical precision, safety, and patient prognosis. Meanwhile, we discusse…",
+          "authors": "Sun Y, Luo X, Shen X, Zhu Z, Liu S, et al.",
+          "journal": "Methods Mol Biol",
+          "year": 2027,
+          "doi": "10.1007/978-1-0716-5695-2_22",
+          "evLevel": "3",
+          "subcat": "surgical",
+          "field": "robot",
+          "id": "robot_43052666",
           "citations": 0,
           "altmetric": 0,
           "news_count": 0,
@@ -430,20 +567,20 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "43207302",
-          "title": "Domain-adversarial gated CNN-LSTM network for cross-subject locomotion recognition in lower-limb exoskeletons.",
-          "abstract": "Cross-subject locomotion recognition in lower-limb exoskeletons is challenged by gait variability and unstable predictions. We propose a domain-adversarial neural network (DANN) with a gated-fusion convolutional neural network-long short-term memory backbone integrating inverse kinematics and inertial measurement unit (IMU) signals. Modality-specific branches extract temporal features, followed by gated fusion, domain-adversarial learning, target-subject calibration, and causal probability averaging. Four locomotion modes were evaluated using leave-one-subject-out validation in five- and ten-subject cohorts. In the five-subject cohort, DANN increased accuracy from 66.92% to 74.72%. In a matched five-fold ablation, equal-weight fusion achieved higher accuracy than IMU-only input for all fiv…",
-          "authors": "Yun J, Meng Q, Wan C, Wang Y",
-          "journal": "Med Eng Phys",
+          "pmid": "42679504",
+          "title": "Effects of Lokomat-based robotic-assisted gait training and physical therapy on gait quality in children with cerebral palsy: A severity-stratified analysis.",
+          "abstract": "[BACKGROUND] Robotic-assisted gait training (RAGT) is increasingly used in paediatric rehabilitation to promote intensive walking practice in children with cerebral palsy (CP). However, evidence regarding its effectiveness on gait quality remains limited. [RESEARCH QUESTION] This retrospective observational study aims to: i) assess the effects of Lokomat-based RAGT and physical therapy (PT) on spatiotemporal gait parameters and overall gait quality; (ii) investigate whether treatment response differs by motor impairment severity, classified by the Gross Motor Function Classification System (GMFCS levels I, II, III). [METHODS] The study included 52 children with CP (GMFCS levels I-III) who underwent a 4-week, 20-day rehabilitation program: each day, participants attended one Lokomat-based R…",
+          "authors": "Donno L, Cimolin V, Francia C, Molteni L, Andreoni G, et al.",
+          "journal": "Gait Posture",
           "year": 2026,
-          "doi": "10.1088/1873-4030/aecb73",
+          "doi": "10.1016/j.gaitpost.2026.110628",
           "evLevel": "3",
           "subcat": "rehab",
           "field": "robot",
-          "id": "robot_43207302",
+          "id": "robot_42679504",
           "citations": 0,
           "altmetric": 0,
           "news_count": 0,
@@ -452,7 +589,29 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42459000",
+          "title": "Effects of Exoskeleton-Assisted Rehabilitation in Children with Cerebral Palsy According to Ambulatory Status.",
+          "abstract": "[AIMS] To examine the effects of exoskeleton-assisted rehabilitation in children with spastic cerebral palsy (CP) and explore whether outcomes differ by ambulatory status. [METHODS] This exploratory longitudinal study included 20 children with spastic CP (aged 10-13 years; GMFCS I-IV) who completed a 10-week exoskeleton-assisted program (20 sessions, 30 min/session). Participants were classified as independent ambulators (GMFCS I-II, [RESULTS] Main effects of time were observed for GMFM-88 ( [CONCLUSIONS] Exoskeleton-assisted rehabilitation may be associated with differential changes by ambulatory status in children with CP, particularly in balance outcomes, but subgroup and longer-term findings should be interpreted cautiously. Trial registration: Clinical Research Information Service (CR…",
+          "authors": "Park GL, Jeong YG, Koo JW",
+          "journal": "Phys Occup Ther Pediatr",
+          "year": 2026,
+          "doi": "10.1080/01942638.2026.2701124",
+          "evLevel": "3",
+          "subcat": "rehab",
+          "field": "robot",
+          "id": "robot_42459000",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
         }
       ],
       "popular": []
@@ -460,17 +619,17 @@
     "ai": {
       "new": [
         {
-          "pmid": "43228944",
-          "title": "Artificial intelligence in pediatric oncology imaging: current applications, challenges, and future perspectives.",
-          "abstract": "[BACKGROUND] Pediatric tumors represent a unique oncological challenge, characterized by high biological heterogeneity, developmental variability, limited disease prevalence, and stringent requirements for long-term quality of life. Although artificial intelligence (AI) has achieved substantial advances in adult oncology imaging, its application to pediatric tumors remains comparatively immature. This narrative review summarizes current applications of AI in pediatric oncology imaging, evaluates barriers to clinical translation, and discusses future directions for developing pediatric-specific AI approaches. [DATA SOURCES] A narrative review was conducted on the application of AI in pediatric oncology imaging. We included original research studies, meta-analyses, systematic reviews, clinic…",
-          "authors": "Chen YQ, Huang LB",
-          "journal": "World J Pediatr",
+          "pmid": "43253593",
+          "title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+          "abstract": "[BACKGROUND] Pulmonary hypertension (PH) requires invasive hemodynamic confirmation. Noninvasive imaging supports probability assessment; however, the comparative accuracy of conventional and AI approaches remains uncertain. Validation methods, thresholds, and patient selection differ. [OBJECTIVE] This review compares the sensitivity and specificity of conventional and AI-enhanced imaging for PH using a Bayesian network meta-analysis (NMA). [METHODS] PubMed, Embase, Web of Science Core Collection, and the Cochrane Library were searched from inception to September 12, 2026. Eligible studies included adults who underwent right heart catheterization (RHC) and provided extractable patient-based diagnostic data for at least two network nodes. Eight nodes covered conventional and AI-enhanced ech…",
+          "authors": "Cao Y, Hui S, Bai L, Huang Y, Hong Y, et al.",
+          "journal": "J Med Internet Res",
           "year": 2026,
-          "doi": "10.1007/s12519-026-01137-z",
+          "doi": "10.2196/109329",
           "evLevel": "1a",
           "subcat": "imaging",
           "field": "ai",
-          "id": "ai_43228944",
+          "id": "ai_43253593",
           "citations": 0,
           "altmetric": 0,
           "news_count": 0,
@@ -479,20 +638,42 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "43217855",
-          "title": "Clinical applications, methodological characteristics, and translational challenges of machine learning-based artificial intelligence models in gastric cancer: a systematic review.",
-          "abstract": "[BACKGROUND AND AIM] Machine learning (ML)-based artificial intelligence (AI) models have been increasingly developed for gastric cancer, supporting applications in diagnosis, prognosis assessment, classification, and treatment response prediction. However, the methodological characteristics, validation strategies, and readiness of these models for clinical translation remain unclear. This study aimed to systematically characterize the clinical applications, methodological features, validation strategies, and reported performance of ML-based AI models in gastric cancer, and to identify evidence gaps that may affect their clinical translation. [METHODS] We searched Web of Science and PubMed from database inception to August 1, 2025. Two reviewers screened studies of machine-learning models …",
-          "authors": "Wu K, Liu B, Huang L, Zao Y, Gao Y, et al.",
-          "journal": "Int J Med Inform",
+          "pmid": "41925003",
+          "title": "Machine learning in the prediction of liver iron concentration and iron chelation therapy adjustment.",
+          "abstract": "[OBJECTIVES] Iron chelation therapy titration is managed by hematologists who monitor iron levels and adjust medication dosages to achieve patient outcomes. This study developed a machine learning (ML) algorithm to predict the liver iron concentration (LIC) and chelation therapy adjustments. [METHODS] This retrospective, single-centre cohort study included adult patients who underwent FerriScan MRI to obtain LIC for chelation therapy monitoring. Using an XgBoost-based ML framework, the proximal-time model (PTM) utilised clinical/drug, laboratory and MRI data features from one visit prior to the target visit, whereas the all-time model (ATM) utilised the data from all prior visits. [RESULTS] 94 patients with 892 consecutive visits between January 2008 and November 2018 were included in this…",
+          "authors": "Loh JB, Kim S, Ward R, Sagheb S, Binding A, et al.",
+          "journal": "Hematology",
           "year": 2026,
-          "doi": "10.1016/j.ijmedinf.2026.106867",
-          "evLevel": "1a",
+          "doi": "10.1080/16078454.2026.2647314",
+          "evLevel": "2",
           "subcat": "prediction",
           "field": "ai",
-          "id": "ai_43217855",
+          "id": "ai_41925003",
+          "citations": 1,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42400420",
+          "title": "Accelerated Deep-Learning-Based Image Reconstruction for 3D T2 Dark-fluid in Imaging of Multiple Sclerosis.",
+          "abstract": "[OBJECTIVES] Deep-learning (DL)-accelerated MRI can significantly reduce acquisition times. Studies evaluating interchangeability with conventional 3D data sets, particularly for monitoring disease activity in multiple sclerosis (MS), are lacking. This study investigated interchangeability and comparability between conventional fluid-attenuated 3D-T2-SPACE dark-fluid (c-3D-T2) and accelerated DL-based fluid-attenuated 3D-T2-SPACE dark-fluid (DL-3D-T2) in detecting new white matter lesions lesions on brain MRIs. [MATERIALS AND METHODS] In this prospective study, 94 patients with confirmed MS (n=77) or suspected chronic inflammatory CNS disease (n=17), underwent clinically indicated brain MRI at 1.5T. Each participant underwent both c-3D-T2 (5:01 min) and DL-3D-T2 (2:48 min) imaging. Primary…",
+          "authors": "Altmann S, Mercado MAA, Michael AE, Kondova M, Paul RH, et al.",
+          "journal": "Invest Radiol",
+          "year": 2027,
+          "doi": "10.1097/RLI.0000000000001300",
+          "evLevel": "2",
+          "subcat": "imaging",
+          "field": "ai",
+          "id": "ai_42400420",
           "citations": 0,
           "altmetric": 0,
           "news_count": 0,
@@ -501,20 +682,64 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "43158107",
-          "title": "Estimation of Longitudinal Lipid Levels Among Cohorts of Patients With Type 2 Diabetes in the ACCORD Study.",
-          "abstract": "[BACKGROUND] Lipid response to statin therapy varies widely between individuals, complicating cardiovascular risk reduction in type 2 diabetes. Randomized trials estimate average efficacy, but individualized prediction of lipid change and its uncertainty remains limited. We sought to quantify and predict person-level changes in multiple lipid fractions following statin initiation in the ACCORD (Action to Control Cardiovascular Risk in Diabetes) study. [METHODS] Among 3509 ACCORD participants with type 2 diabetes newly initiated on simvastatin with 12-month lipid follow-up, we developed machine learning models to predict changes in low-density lipoprotein cholesterol (LDL-C), high-density lipoprotein cholesterol, triglycerides, very LDL, and total cholesterol from baseline clinical features…",
-          "authors": "Harris C, Olshvang D, Chellappa R, Santhanam P",
-          "journal": "J Am Heart Assoc",
+          "pmid": "43074481",
+          "title": "EffNetV2M-ViT: A Hybrid Deep Learning Model for MRI-Based Differentiation of Glioblastoma and Brain Metastasis.",
+          "abstract": "Noninvasive differentiation between glioblastoma (GBM) and brain metastasis (BM) remains challenging because of substantial overlap in their MRI appearance. Existing deep learning (DL) approaches have primarily relied on either convolutional neural networks (CNNs), which capture local spatial features, or transformer-based models, which capture long-range contextual relationships. However, the complementary value of combining these representations for GBM-BM discrimination has not been sufficiently investigated, using independently validated multicenter data. This study aimed to develop and evaluate a hybrid CNN-Vision Transformer (ViT) framework for automated differentiation of GBM from BM. The framework integrates EfficientNet-based convolutional feature extraction with ViT-based global …",
+          "authors": "Berg M, Haleva E, Ben-Eliezer N, Artzi M",
+          "journal": "NMR Biomed",
+          "year": 2027,
+          "doi": "10.1002/nbm.70438",
+          "evLevel": "2",
+          "subcat": "imaging",
+          "field": "ai",
+          "id": "ai_43074481",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42925842",
+          "title": "Deep learning classification of benign and malignant adnexal lesions on pelvic MRI.",
+          "abstract": "[OBJECTIVES] Despite the recent introduction of O-RADS MRI to standardize MRI assessment of adnexal lesions, diagnostic imaging remains challenging. Artificial intelligence might provide help in radiological decision support. Therefore, we trained deep convolutional neural networks (CNN) for detection and classification of benign and malignant adnexal lesions. [MATERIALS AND METHODS] Two radiologists (R1/R2) retrospectively assigned MR-O-RADS scores on multiparametric MRI performed in 144 patients (median age 50.2 ± 14.3 years) prospectively included between 11/2016-12/2024 after diagnosis of indeterminate adnexal lesions on transvaginal ultrasound. R1 manually three-dimensionally segmented ovaries/adnexal lesions. Histopathology or 2-year-follow-up served as gold standard. Transverse T2WI…",
+          "authors": "Mokry T, Bischoff A, Netzer N, Hielscher T, Flechtenmacher C, et al.",
+          "journal": "Eur J Radiol",
           "year": 2026,
-          "doi": "10.1161/JAHA.126.049420",
-          "evLevel": "1b",
+          "doi": "10.1016/j.ejrad.2026.113308",
+          "evLevel": "2",
+          "subcat": "imaging",
+          "field": "ai",
+          "id": "ai_42925842",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "42849862",
+          "title": "Interpretable Machine Learning for Course Prediction in Central Serous Chorioretinopathy Using Baseline Optical Coherence Tomography From a Multicenter Cohort.",
+          "abstract": "[PURPOSE] To predict disease clinical course in central serous chorioretinopathy (CSC) using an interpretable machine learning model applied to baseline artificial intelligence (AI)-derived optical coherence tomography (OCT) biomarkers acquired at first presentation. [DESIGN] Multicenter, retrospective cohort study. [PARTICIPANTS] Overall, 329 treatment-naïve CSC eyes recruited across 8 international centers in Europe, the Middle East, Asia, and North Africa. [METHODS] Treatment-naïve CSC patients were retrospectively included and classified, based on follow-up, as acute or chronic CSC according to subretinal fluid (SRF) resolution. Baseline OCT biomarkers were extracted using an AI-based platform (Discovery OCT Biomarker Detector; RetinAI AG, Switzerland), which quantified retinal layer t…",
+          "authors": "Ferro Desideri L, Eldridge N, Berger LE, Ebneter A, Todorova M, et al.",
+          "journal": "Am J Ophthalmol",
+          "year": 2026,
+          "doi": "10.1016/j.ajo.2026.10.002",
+          "evLevel": "2",
           "subcat": "prediction",
           "field": "ai",
-          "id": "ai_43158107",
+          "id": "ai_42849862",
           "citations": 0,
           "altmetric": 0,
           "news_count": 0,
@@ -523,120 +748,78 @@
             "new"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         },
         {
-          "pmid": "43241124",
-          "title": "Certified large language model-based diagnostic decision support in rheumatology: a randomised controlled trial.",
-          "abstract": "[OBJECTIVES] To evaluate whether access to a certified large language model (LLM)-based clinical decision support system improves physician diagnostic performance in rheumatology compared with conventional diagnostic resources alone. [METHODS] In this multicentre, open-label, randomised controlled trial, 82 physicians from seven hospitals in two countries were randomised 1:1 to conventional diagnostic resources plus Prof. Valmed or conventional resources alone. Participants assessed three rheumatology vignettes before and after assistance. The primary outcome was top-1 diagnostic accuracy. Secondary outcomes included top-3 accuracy, diagnostic reasoning, confidence, case processing time and perceived support quality. [RESULTS] Top-1 accuracy increased from 22.2% to 33.3% in the interventio…",
-          "authors": "Kremer P, Schlicker N, Hasnaj R, Bamberger J, Witte T, et al.",
-          "journal": "RMD Open",
+          "pmid": "42619040",
+          "title": "Machine learning-derived serum carbon dioxide trajectories in predicting prognosis of patients with acute aortic dissection.",
+          "abstract": "Venous partial pressure of carbon dioxide (PvCO 2 ) indicates postoperative adverse outcomes in patients with acute aortic dissection, and its trajectories over time affecting postoperative adverse outcomes remain unclear. This study aimed to investigate the relationship between PvCO 2 trajectories and postoperative adverse outcomes, as well as clinical application through group-based trajectory modeling and machine-learning algorithms. This retrospective cohort study analyzed data from 642 patients with acute aortic dissection treated at the Fourth Hospital of Hebei Medical University from 2019 to 2024, to determine postoperative adverse outcomes, including 6-month mortality and complications. Three PvCO 2 tests within the first 72 hours of admission were used to analyze PvCO 2 trajectori…",
+          "authors": "Zhao YB, Zhang X, Zhu MX, Wang YX, Ding WT, et al.",
+          "journal": "Med Gas Res",
           "year": 2026,
-          "doi": "10.1136/rmdopen-2026-007591",
+          "doi": "10.4103/mgr.MEDGASRES-D-25-00361",
+          "evLevel": "2",
+          "subcat": "prediction",
+          "field": "ai",
+          "id": "ai_42619040",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        },
+        {
+          "pmid": "43261190",
+          "title": "Artificial intelligence in hepatocellular carcinoma: evidence maturity, clinical translation, and future directions.",
+          "abstract": "Hepatocellular carcinoma (HCC) represents a leading cause of cancer-related mortality worldwide. According to GLOBOCAN 2022, there were 866,136 new cases and 758,725 deaths from liver cancer globally; these statistics pertain to liver cancer overall rather than HCC specifically. Artificial intelligence (AI) is under active investigation across the HCC care continuum, encompassing imaging-based detection and characterization, digital pathology, prognostic risk stratification, treatment-response modeling, and biomarker discovery. This narrative review assesses these AI applications from a clinical translation perspective, differentiating between retrospective discrimination, external validation, calibration, clinical utility, prospective evaluation, and implementation readiness. This review …",
+          "authors": "Krishnan A, Schneider CV, Kadakia KC, Mukherjee D, Alessy SA, et al.",
+          "journal": "EClinicalMedicine",
+          "year": 2026,
+          "doi": "10.1016/j.eclinm.2026.104419",
+          "evLevel": "2",
+          "subcat": "genomics",
+          "field": "ai",
+          "id": "ai_43261190",
+          "citations": 0,
+          "altmetric": 0,
+          "news_count": 0,
+          "influential": 0,
+          "tags": [
+            "new"
+          ],
+          "views": 0,
+          "published_date": "2027-01-02"
+        }
+      ],
+      "popular": [
+        {
+          "pmid": "41769797",
+          "title": "Integrating ChatGPT into knowledge-retrieval tutorials in undergraduate medical education: a prospective evaluation of higher-order learning and feasibility.",
+          "abstract": "[BACKGROUND] Generative artificial intelligence (AI) platforms such as ChatGPT present new opportunities to strengthen competency-based medical education (CBME). While retrieval practice is a proven strategy for enhancing long-term retention, its application to higher-order domains of Bloom's taxonomy within CBME, particularly when scaffolded by AI, remains underexplored. To our knowledge, this is the first longitudinal CBME study worldwide to evaluate supervised ChatGPT-assisted retrieval practice and its durability over time. [METHODS] We conducted a six-month, prospective, non-randomised delayed-intervention study and all 270 third-year MBBS students (including supplementary batch) at a private medical college in South India were invited to participate in a faculty-supervised ChatGPT-as…",
+          "authors": "Daniel RA, V N, Bn S, Daniel A, R V",
+          "journal": "Med Educ Online",
+          "year": 2026,
+          "doi": "10.1080/10872981.2026.2639203",
           "evLevel": "1b",
           "subcat": "llm",
           "field": "ai",
-          "id": "ai_43241124",
-          "citations": 0,
+          "id": "ai_41769797",
+          "citations": 13,
           "altmetric": 0,
           "news_count": 0,
-          "influential": 0,
+          "influential": 2,
           "tags": [
-            "new"
+            "new",
+            "pop"
           ],
           "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43231125",
-          "title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study.",
-          "abstract": "[BACKGROUND] Advances in AI for medical imaging have largely focused on automating or augmenting clinical workflows. We propose a different approach: using AI models of human visual recognition to train humans efficiently in challenging image interpretation tasks. We demonstrate this paradigm in histology education, an increasingly time-constrained bottleneck in pathology residency. [METHODS] We developed a perceptual learning tool based on artificial neural network models of human visual recognition, and compared it with unassisted practice in a prospective, quasi-randomized controlled study. First-year pathology residents (N=121) learned to classify breast and prostate biopsies using multimagnification histologic displays. AI guided residents' learning by (1) predicting case difficulty t…",
-          "authors": "Talbot MB, Vaidya A, Chian K, Muratova M, Mitchell RN, et al.",
-          "journal": "NEJM AI",
-          "year": 2026,
-          "doi": "10.1056/AIoa2600421",
-          "evLevel": "1b",
-          "subcat": "genomics",
-          "field": "ai",
-          "id": "ai_43231125",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43241147",
-          "title": "Improved Automated Detection of Knee Menisci and Ligamentous Injuries on MRI Using Privileged Anatomical Information.",
-          "abstract": "[RATIONALE AND OBJECTIVES] Most knee magnetic resonance imaging (MRI) classifiers learn from examination-level labels alone. We evaluated whether anatomical masks used only during training improve knee MRI classification, which components contribute, and how training variability and endpoint definitions affect interpretation. [MATERIALS AND METHODS] Five-fold patient-disjoint analyses of prospectively enrolled patients compared anterior cruciate ligament (ACL), posterior cruciate ligament (PCL), and meniscal classifiers against expert MRI labels. A seven-arm ablation, three paired training seeds, meniscal reference-class analyses, and frozen external ensembles assessed discrimination using area under the receiver operating characteristic curve (AUROC). [RESULTS] Original AUROC differences …",
-          "authors": "Riahi F, Shahrezaee M, N Asl A, Hassanzadeh M, Kargar J, et al.",
-          "journal": "Acad Radiol",
-          "year": 2026,
-          "doi": "10.1016/j.acra.2026.12.001",
-          "evLevel": "2",
-          "subcat": "imaging",
-          "field": "ai",
-          "id": "ai_43241147",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43226830",
-          "title": "Deep learning for infarct growth tracking using paired baseline and follow-up MRI.",
-          "abstract": "[OBJECTIVES] Infarct growth between baseline and follow-up imaging may provide prognostic information and serve as a quantitative imaging endpoint after acute stroke treatment. However, conventional measurement requires lesion delineation at both time points, registration, and subtraction. We compared single- and dual-time-point deep learning approaches for infarct growth quantification on diffusion MRI. [MATERIALS AND METHODS] Imaging data were obtained from three prospective multicenter trials. Models were trained on 118 paired cases and externally tested on 65 cases. Four nnU-Net strategies were evaluated: a single-time-point subtraction model and three dual-time-point models jointly processing baseline and follow-up diffusion-weighted imaging (DWI) and apparent diffusion coefficient (A…",
-          "authors": "Talati IA, van Voorst H, Konduri PR, Canals P, Yu Y, et al.",
-          "journal": "Eur Radiol",
-          "year": 2026,
-          "doi": "10.1007/s00330-026-13165-4",
-          "evLevel": "2",
-          "subcat": "imaging",
-          "field": "ai",
-          "id": "ai_43226830",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
-        },
-        {
-          "pmid": "43214293",
-          "title": "Application of artificial intelligence in gastroenterology and hepatology: Latest advances and future trends.",
-          "abstract": "Currently, the application of artificial intelligence (AI) - represented by deep learning (DL) and machine learning - in the field of digestive system diseases is advancing rapidly. It has delivered breakthroughs in medical imaging analysis, pathological feature identification, multi-omics data integration and other domains, offering new technological pathways for comprehensive disease diagnosis and treatment. This article reviews the latest progress in AI applications within this field. Meanwhile, the implementation of AI in this domain still faces multiple practical challenges: Insufficient availability of high-quality, annotated multi-center medical datasets; limited generalizability of some algorithms when adapting to equipment disparities across hospitals of different tiers; the persi…",
-          "authors": "Huang TJ, Liu Y, Guan YS",
-          "journal": "World J Methodol",
-          "year": 2026,
-          "doi": "10.5662/wjm.128114",
-          "evLevel": "2",
-          "subcat": "imaging",
-          "field": "ai",
-          "id": "ai_43214293",
-          "citations": 0,
-          "altmetric": 0,
-          "news_count": 0,
-          "influential": 0,
-          "tags": [
-            "new"
-          ],
-          "views": 0,
-          "published_date": "2026-12-26"
+          "published_date": "2027-01-02"
         }
-      ],
-      "popular": []
+      ]
     }
   },
   "archives": {
